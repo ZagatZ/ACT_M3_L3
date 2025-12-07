@@ -1,0 +1,10 @@
+// layout _hero.scss
+
+@use '../abstracts/variables';
+
+.hero {
+    margin-top: variables.$spacer-xxl;
+  .container {
+    text-align: center;
+  }
+}

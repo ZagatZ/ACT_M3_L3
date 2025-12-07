@@ -1,0 +1,14 @@
+// components _button.scss
+
+@use '../abstracts/variables';
+
+.btn{
+display: inline-block;
+padding: variables.$spacer-sm;
+border-radius: 4px;
+color: variables.$color-card;
+background: variables.$color-gray;
+ &--primary{
+    background: variables.$color-primary;
+  }
+}

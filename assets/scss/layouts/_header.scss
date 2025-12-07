@@ -1,0 +1,22 @@
+
+@use '../abstracts/variables';
+@use '../abstracts/mixins';
+
+.site-header{
+    background: variables.$color-card;
+    border-bottom: 1px solid variables.$color-lightgray;
+
+    .container{
+        // display: flex;
+        // justify-content: space-between;
+        // align-items: center;
+        @include mixins.flex-layout(space-between);
+        padding: variables.$spacer-sm;
+    }
+}
+
+.nav{
+    &__link{
+        margin-left: variables.$spacer;
+    }
+}

@@ -1,0 +1,29 @@
+// Manifest file for main styles
+
+
+//
+// 1. Abstracts
+@use './abstracts/variables';
+@use './abstracts/mixins';
+@use './abstracts/utils';
+// 2. Vendors
+
+// 3. Base
+@use './base/reset';
+@use './base/base';
+@use './base/typography';
+
+// 4. Layout
+@use './layouts/container';
+@use './layouts/header';
+@use './layouts/hero';
+@use './layouts/features';
+@use './layouts/footer';
+
+// 5. Components
+@use './components/button';
+@use './components/card';
+
+// 6. Pages
+
+// 7. Themes

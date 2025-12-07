@@ -1,0 +1,62 @@
+@use './variables';
+
+// Mixin para media queries (mobile first)
+
+
+@mixin respond-to($breakpoint) {
+
+    // pantallas pequeñas
+    @if $breakpoint == sm {
+        @media (min-width: variables.$bp-sm) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint == md {
+        @media (min-width: variables.$bp-md) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint == lg {
+        @media (min-width: variables.$bp-lg) {
+            @content;
+        }
+    }
+
+    @else {
+        @content;
+    }
+}
+
+
+// Mixin para layouts con display grid
+@mixin grid-layout($fraction) {
+    display: grid;
+    gap: variables.$spacer;
+    grid-template-columns: $fraction;
+}
+
+@mixin flex-layout($justification: center){
+    display: flex;
+    align-items: center;
+    justify-content: $justification;
+    gap:variables.$spacer;
+    
+}
+
+//mixins para fuentes responsivas segun tamaño de pantalla
+
+
+
+@mixin responsive-font-size($size){
+    font-size: $size;
+
+    @include respond-to(md){
+        font-size: $size * 1.2;
+    }
+
+    @include respond-to(lg){
+        font-size: $size * 1.7;
+    }
+}

@@ -1,0 +1,13 @@
+// layout _footer.scss
+
+@use '../abstracts/variables';
+
+.site-footer {
+    
+    color: variables.$color-gray;
+    text-align: center;
+    padding: variables.$spacer 0;
+    margin-top: variables.$spacer-xxl;
+    font-size: 0.9rem;
+    border-top: 1px solid variables.$color-lightgray;
+}

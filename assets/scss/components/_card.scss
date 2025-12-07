@@ -1,0 +1,10 @@
+@use '../abstracts/variables';
+
+.card {
+    background : variables.$color-card;
+    border: 1px solid variables.$color-lightgray;
+    padding: variables.$spacer;
+    border-radius: 6px;
+    margin: variables.$spacer-sm 0;
+    text-align: center;
+}

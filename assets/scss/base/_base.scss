@@ -1,0 +1,7 @@
+@use '../abstracts/variables'; //namespace automático 'variables'
+
+body{
+    font-family: variables.$font-stack-base;
+    color: variables.$color-text;
+    background: variables.$color-bg;
+}

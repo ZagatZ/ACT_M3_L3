@@ -1,0 +1,21 @@
+// layout _features.scss
+@use '../abstracts/variables';
+@use '../abstracts/mixins';
+
+.features {
+    margin-top: variables.$spacer-xxl;
+    // display: grid;
+    // grid-template-columns: repeat(3, 1fr);
+    // gap: variables.$spacer;
+
+    @include mixins.grid-layout(1fr);
+
+    // Breakpoints responsivos
+    @include mixins.respond-to(md) {
+        @include mixins.grid-layout(repeat(2, 1fr));
+    }
+
+    @include mixins.respond-to(lg) {
+        @include mixins.grid-layout(repeat(3, 1fr));
+    }
+}
